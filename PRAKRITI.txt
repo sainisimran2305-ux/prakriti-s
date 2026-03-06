@@ -1,0 +1,164 @@
+Brand Identity & Logo Design
+Brand Name Treatment
+Prakriti (प्रकृति) - Sanskrit for "Nature/Natural State"
+Logo typography should incorporate organic elements:
+Flowing, elegant script font with leaf motifs integrated into letters
+The dot on 'i' could be a small leaf or flower bud
+Letters should have gentle curves mimicking vine growth
+Subtle gradient from deep forest green to lighter sage
+Visual Identity
+Primary Colors:
+Forest Green (#2D5016)
+Sage Green (#87A96B)
+Cream (#FFF8DC)
+Earthy Brown (#8B4513)
+Soft Pink (#FFE4E1)
+Accent Colors: Gold (#FFD700) for premium feel
+Typography: Primary - Playfair Display or Cormorant Garamond, Secondary - Open Sans
+Technical Specifications
+File Structure
+
+
+/prakriti-website
+  ├── index.html
+  ├── styles.css
+  ├── script.js
+  └── /assets
+      ├── /images
+      └── /icons
+Core Features Required
+Responsive Design: Mobile-first approach (320px to 1920px+)
+Performance: Lazy loading, optimized animations
+Browser Compatibility: Chrome, Firefox, Safari, Edge
+SEO Optimized: Meta tags, semantic HTML5
+Accessibility: ARIA labels, keyboard navigation
+Website Sections - Detailed Requirements
+1. Navigation Bar
+Fixed sticky header with transparent-to-solid scroll effect
+Logo on left, menu items center, CTA button right
+Mobile hamburger menu with smooth slide animation
+Menu items: Home, About, Products, Ingredients, Rituals, Testimonials, Contact
+2. Hero Section
+Full viewport height with parallax background
+Background: Misty forest with herbs and flowers
+Animated tagline appearance (typewriter or fade-in effect)
+Primary CTA: "Discover Natural Beauty" with hover glow effect
+Secondary CTA: "Watch Our Story" (video modal)
+Floating particle effects (leaves, petals)
+3. About Section
+Split layout: Text left, image collage right
+Content highlights:
+"5000 Years of Ayurvedic Wisdom"
+"Zero Chemicals, 100% Nature"
+"Handcrafted with Love"
+Stats counter animation on scroll:
+100% Natural
+50+ Herbs Used
+10,000+ Happy Customers
+4. Products Showcase
+Interactive product carousel/grid
+Product categories: Face Care, Body Care, Hair Care
+Each product card includes:
+3D hover rotation effect
+Quick view modal
+Star rating
+Price (in INR/USD)
+"Add to Wishlist" heart icon
+Featured products with "Bestseller" or "New" badges
+5. Ingredients Gallery
+Interactive circular ingredient wheel
+Click to reveal benefits
+Ingredients with custom illustrations:
+Neem: Antibacterial properties
+Turmeric: Natural glow
+Rose: Hydration & fragrance
+Aloe Vera: Healing & soothing
+Sandalwood: Cooling effect
+Saffron: Radiance booster
+6. Ancient Rituals Section
+Timeline design showing evolution of skincare
+Interactive tabs/accordion for different rituals:
+Ubtan Ceremony
+Oil Pulling
+Gua Sha Techniques
+Ayurvedic Face Mapping
+7. Testimonials
+Auto-playing carousel with pause on hover
+Include customer photo, name, age, skin type
+Before/after slider option
+Video testimonials embed
+8. Why Choose Prakriti
+Icon-based feature grid:
+🌿 100% Organic Certified
+🐰 Cruelty-Free & Vegan
+♻️ Sustainable Packaging
+🏛️ Ancient Formulations
+🔬 Dermatologically Tested
+🌍 Carbon Neutral Shipping
+9. Newsletter Section
+Nature-themed background
+Email input with animated leaf border
+GDPR compliance checkbox
+Success message animation
+10. Footer
+Multi-column layout
+Quick links, policies, social media
+Instagram feed integration placeholder
+Payment methods icons
+Certification badges
+Interactive Elements & Animations
+JavaScript Features
+javascript
+
+
+// Required functionalities:
+1. Smooth scroll navigation
+2. Intersection Observer for fade-in animations
+3. Product filter/search functionality
+4. Newsletter form validation
+5. Mobile menu toggle
+6. Image lazy loading
+7. Testimonial carousel
+8. Ingredient wheel interaction
+9. Back-to-top button
+10. Loading animation on page load
+CSS Animations
+Leaf falling animation in background
+Water ripple effect on CTAs
+Gradient color transitions
+Card flip animations
+Progress bars for ingredient benefits
+Morphing blob shapes in background
+Performance Optimization
+Minified CSS/JS
+Compressed images (WebP format)
+CSS Grid and Flexbox for layouts
+Variable fonts for better loading
+Critical CSS inline
+Async JavaScript loading
+Additional Features
+Dark/Light mode toggle
+Multi-language support placeholder (English/Hindi)
+WhatsApp chat widget
+Product quick search
+Skin type quiz modal
+Virtual try-on placeholder
+Meta Tags & SEO
+html
+
+
+<!-- Include comprehensive meta tags -->
+- OpenGraph tags for social sharing
+- Twitter cards
+- Schema markup for products
+- Canonical URLs
+- Meta descriptions for each section
+Deliverables
+Create a complete, production-ready website with:
+
+Clean, commented code
+Cross-browser tested
+Mobile-responsive
+Fast loading (target: <3s)
+SEO optimized
+Ready for immediate deployment
